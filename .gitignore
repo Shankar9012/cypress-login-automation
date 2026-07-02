@@ -1,0 +1,11 @@
+node_modules/
+
+.env
+
+cypress/videos/
+
+cypress/screenshots/
+
+reports/
+
+mochawesome-report/
